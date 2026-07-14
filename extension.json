@@ -1,0 +1,8 @@
+{
+  "name": "wrightcapbot-pipeline-self-healing",
+  "version": "1.0.0",
+  "description": "Pipeline Self-Healing \u00e2\u20ac\u201d Automatische Fehlerbehebung",
+  "type": "extension",
+  "min_version": "1.0.0",
+  "repository": "https://github.com/jarvix-code/wrightcapbot-pipeline-self-healing"
+}
